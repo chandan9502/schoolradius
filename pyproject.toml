@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schoolradius"
+dynamic = ["version"]
+description = "Child road casualties within 500 metres of every school in England: data pipeline for the SchoolRadius site."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Chandan Gowda Hadli Subhash"}]
+keywords = ["road-safety", "schools", "stats19", "open-data", "geospatial", "uk"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "pyproj>=3.5", "requests>=2.31"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4", "build>=1"]
+
+[project.scripts]
+schoolradius = "schoolradius.cli:main"
+
+[project.urls]
+Homepage = "https://chandan9502.github.io/schoolradius/"
+Source = "https://github.com/chandan9502/schoolradius"
+
+[tool.setuptools.dynamic]
+version = {attr = "schoolradius.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+schoolradius = ["data/*.json"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/conftest.py" = ["E501"]
