@@ -1,0 +1,10 @@
+{
+  "2025": {
+    "source": "https://www.gov.uk/government/statistics/reported-road-casualties-great-britain-final-results-2025/rrcgb-2025-introduction-and-main-findings",
+    "note": "Reported road casualties Great Britain 2025, Great Britain totals; KSI figures are severity-adjusted",
+    "casualties": 127883,
+    "fatalities": 1538,
+    "ksi_adjusted": 29918,
+    "child_ksi_adjusted": 2432
+  }
+}
