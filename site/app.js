@@ -440,7 +440,8 @@
       if (school.sr) facts += ` ${fmt(school.sr)} of these injuries happened on weekdays during school-run hours (7:30 to 9:30am and 2:30 to 5:30pm).`;
       lines.push(facts);
       const extra = [];
-      if (school.roads.length) extra.push(`The roads with the most child casualties were ${school.roads.map(([road, n]) => `the ${road} (${n})`).join(" and ")}.`);
+      if (school.roads.length === 1) extra.push(`The numbered road with the most child casualties was the ${school.roads[0][0]} (${school.roads[0][1]}).`);
+      else if (school.roads.length) extra.push(`The numbered roads with the most child casualties were ${school.roads.map(([road, n]) => `the ${road} (${n})`).join(", ").replace(/, ([^,]*)$/, " and $1")}.`);
       const fast = school.speed[1] + school.speed[2];
       if (fast) extra.push(`${fmt(fast)} of the children were hurt on roads with a speed limit of 30 mph or more.`);
       if (extra.length) { lines.push(""); lines.push(extra.join(" ")); }

@@ -9,6 +9,8 @@ SchoolRadius matches five years of police-recorded road casualties with every op
 [![CI](https://github.com/chandan9502/schoolradius/actions/workflows/ci.yml/badge.svg)](https://github.com/chandan9502/schoolradius/actions/workflows/ci.yml)
 [![Data and site](https://github.com/chandan9502/schoolradius/actions/workflows/data.yml/badge.svg)](https://github.com/chandan9502/schoolradius/actions/workflows/data.yml)
 
+![A SchoolRadius school page: figures, a map of collisions within 500 m, charts and the letter to the council](docs/school-page.png)
+
 ## Why
 
 The Department for Transport's [child casualty factsheet (2025)](https://www.gov.uk/government/statistics/reported-road-casualties-great-britain-child-casualty-factsheet/reported-road-casualties-great-britain-child-casualty-factsheet-2025) found that 70% of children aged 6 to 11 who were killed or seriously injured on the roads were within 500 metres of a school for their age. In 2025, 2,432 children under 16 were killed or seriously injured on Britain's roads ([Reported road casualties Great Britain 2025](https://www.gov.uk/government/statistics/reported-road-casualties-great-britain-final-results-2025/rrcgb-2025-introduction-and-main-findings)).
