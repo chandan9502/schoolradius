@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SchoolRadius: road danger around every school in England</title>
+  <meta name="description" content="How many children were hurt walking or cycling within 500 metres of your child's school? Police-recorded road casualty data for every school in England, with a ready-to-send letter to the council.">
+  <meta property="og:title" content="SchoolRadius: road danger around every school in England">
+  <meta property="og:description" content="Children hurt walking or cycling within 500 metres of every school in England, ranked, mapped and turned into a letter to the council.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/leaflet/leaflet.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <a class="wordmark" href="#/" aria-label="SchoolRadius home">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 3"/><path d="M10 19.5 16 9l6 10.5z" fill="currentColor"/><rect x="14.5" y="19.5" width="3" height="4" fill="currentColor"/></svg>
+        <span>SchoolRadius</span>
+      </a>
+      <nav aria-label="Site">
+        <a href="#/">Search</a>
+        <a href="#/councils">Councils</a>
+        <a href="#/method">Method</a>
+        <a href="https://github.com/chandan9502/schoolradius">Code</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="view" aria-live="polite"><p class="wrap loading">Loading the latest figures…</p></div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>SchoolRadius</strong> is an independent open-source project by <a href="https://www.linkedin.com/in/chandangowda952">Chandan Gowda</a>. It is not affiliated with the Department for Transport, the Department for Education or any council.</p>
+      <p>Contains public sector information from the Department for Transport (road casualty statistics, STATS19) and the Department for Education (Get Information about Schools), licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Code under the MIT licence on <a href="https://github.com/chandan9502/schoolradius">GitHub</a>.</p>
+      <p id="generated"></p>
+    </div>
+  </footer>
+  <div class="tooltip" id="tooltip" role="status" hidden></div>
+</body>
+</html>
