@@ -42,7 +42,30 @@ flowchart LR
 
 ## Checked against published figures
 
-Every build recomputes figures the Department for Transport has published from the same files, and repeats the factsheet's school-proximity analysis. The comparison is printed in the workflow summary and on the site's [Method page](https://chandan9502.github.io/schoolradius/#/method).
+Every build recomputes figures the Department for Transport has published from the same files, and repeats the factsheet's school-proximity analysis. The comparison is printed in the workflow summary and on the site's [Method page](https://chandan9502.github.io/schoolradius/#/method). From the December 2026 build:
+
+| Great Britain, 2025 | Published | SchoolRadius |
+| --- | ---: | ---: |
+| Casualties of all severities | 127,883 | 127,883 |
+| People killed | 1,538 | 1,538 |
+| Killed or seriously injured (severity-adjusted) | 29,918 | 29,918 |
+| Children killed or seriously injured (severity-adjusted) | 2,432 | 2,432 |
+
+| Child KSI casualties within 500 m of an age-appropriate school, England | DfT factsheet | SchoolRadius, 2021 to 2025 |
+| --- | ---: | ---: |
+| Aged 6 to 11 | 70% | 69.4% (3,557 casualties) |
+| Aged 12 to 15 | 36% | 35.3% (4,825 casualties) |
+
+The proximity figures differ slightly because SchoolRadius measures to schools open today rather than at the time of each collision.
+
+## What the data shows
+
+Across 23,997 open schools in England, 2021 to 2025:
+
+- 23,349 of the 28,673 children hurt walking or cycling in England (81%) were within 500 m of a school; 5,540 were killed or seriously injured, and 68 died.
+- 15,036 schools had at least one child hurt walking or cycling within 500 m.
+- Weekday injuries peak in the 8am hour and from 3pm to 4pm, the school run.
+- 22.3% of the children hurt near schools lived in England's most deprived tenth of neighbourhoods, against 4.6% from the least deprived tenth.
 
 ## Run it yourself
 
